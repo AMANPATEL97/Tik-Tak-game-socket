@@ -1,0 +1,36 @@
+.block{
+    height: 30%;
+    width: 30%;
+    background-color: #393E46;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 7rem;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 8px 0px;
+}
+.block:hover{
+    background-color: #626a79;
+}
+.filled{
+    background-color: rgb(220, 99, 99);
+}
+.filled:hover{
+    background-color: rgb(220, 99, 99);
+}
+.winoverlay{
+    position: fixed;
+  top: -100%; /* Start above the viewport */
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(2, 27, 20, 0.9); /* Semi-transparent black */
+  z-index: 9999;
+  animation: slideDown 1s forwards;
+}
+@keyframes slideDown {
+  to {
+    top: 0; /* Ends at the top of the viewport */
+  }
+}
